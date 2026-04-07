@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Profile Manager App — Complete Implementation Guide
 ## iOS Application | UIKit + Swift | Xcode Project
 
@@ -434,3 +435,6 @@ Add via: **Project → Info tab → Custom iOS Target Properties → + button**
 ---
 
 *Profile Manager App — Built with UIKit, Swift 5.9, and zero third-party dependencies.*
+=======
+# SwiftAPP
+>>>>>>> 346965141e761afe5ad27e065afb63bb6de27a04
